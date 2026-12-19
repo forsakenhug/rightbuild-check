@@ -1,0 +1,13 @@
+{
+  "name": "rightbuild-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fail fast when a local test server serves the wrong app or build.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/rightbuild.test.mjs"
+  }
+}
